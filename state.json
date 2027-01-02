@@ -123,6 +123,7 @@
     "PPG:touch_mm50",
     "REG:touch_mm50",
     "RF:rsi_oversold",
+    "RKT:touch_mm50",
     "RL:touch_mm50",
     "SBAC:touch_mm50",
     "SCHW:touch_mm50",
